@@ -1,27 +1,24 @@
 
-A stream is represented by the java.util.stream.Stream<T> interface. This works with objects only.
+A stream is represented by the **java.util.stream.Stream<T> interface**. This works with objects only.
 
-There are also specializations to work with primitive types, such as IntStream, LongStream, and DoubleStream. Also, there are many ways to create a stream. Let's see the three most popular.
+There are also specializations to work with primitive types, such as **IntStream, LongStream, and DoubleStream**. Also, there are many ways to create a stream. Let's see the three most popular.
 
 The first one is creating a stream from a java.util.Collection implementation using the stream() method:
 
-1
-2
-List<String> words = Arrays.asList(new String[]{"hello", "hola", "hallo", "ciao"});
-Stream<String> stream = words.stream();
-java
+1. List<String> words = Arrays.asList(new String[]{"hello", "hola", "hallo", "ciao"});
+
+1. Stream<String> stream = words.stream();
+
 The second one is creating a stream from individual values:
 
-1
-Stream<String> stream = Stream.of("hello","hola", "hallo", "ciao");
-java
+1. Stream<String> stream = Stream.of("hello","hola", "hallo", "ciao");
+
 The third one is creating a stream from an array:
 
-1
-2
-String[] words = {"hello", "hola", "hallo", "ciao"};
-Stream<String> stream = Stream.of(words);
-java
+1. String[] words = {"hello", "hola", "hallo", "ciao"};
+
+1. Stream<String> stream = Stream.of(words);
+
 Intermediate Operations
 You can easily identify intermediate operations; they always return a new stream. This allows the operations to be connected.
 
