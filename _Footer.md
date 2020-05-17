@@ -1,1 +1,1 @@
-### **Next: Stream Interface Intro**
+### **Stream Interface**
