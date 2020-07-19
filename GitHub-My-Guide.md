@@ -49,9 +49,11 @@ STEP 3: Copy repository url
 STEP 3: add you project to remote repository from git shell
 
 $git remote add origin <repository_url>
+
   ex: $git remote add origin https://github.com/inayatm/exercise-services.git
 
 STEP 4 : $git pull origin master
+
 STEP 5 : $git push origin master
 
 STEP 6: now refresh your browser git hub...you should be able to see all the files uploaded into github and others can clone it.
